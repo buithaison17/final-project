@@ -1,0 +1,15 @@
+2026-06-13 08:53:36 [Test worker] INFO  c.e.p.controller.AuthControllerTest - Starting AuthControllerTest using Java 17.0.18 with PID 584 (started by ADMIN in C:\Users\ADMIN\Desktop\project - Copy)
+2026-06-13 08:53:36 [Test worker] INFO  c.e.p.controller.AuthControllerTest - No active profile set, falling back to 1 default profile: "default"
+2026-06-13 08:54:05 [Test worker] INFO  c.e.p.controller.AuthControllerTest - Started AuthControllerTest in 29.664 seconds (process running for 34.664)
+2026-06-13 08:57:23 [Test worker] INFO  c.e.p.controller.AuthControllerTest - Starting AuthControllerTest using Java 17.0.18 with PID 3148 (started by ADMIN in C:\Users\ADMIN\Desktop\project - Copy)
+2026-06-13 08:57:23 [Test worker] INFO  c.e.p.controller.AuthControllerTest - No active profile set, falling back to 1 default profile: "default"
+2026-06-13 08:57:49 [Test worker] INFO  c.e.p.controller.AuthControllerTest - Started AuthControllerTest in 26.937 seconds (process running for 31.972)
+2026-06-13 09:01:34 [Test worker] INFO  c.e.p.controller.AuthControllerTest - Starting AuthControllerTest using Java 17.0.18 with PID 12808 (started by ADMIN in C:\Users\ADMIN\Desktop\project - Copy)
+2026-06-13 09:01:34 [Test worker] INFO  c.e.p.controller.AuthControllerTest - No active profile set, falling back to 1 default profile: "default"
+2026-06-13 09:02:04 [Test worker] INFO  c.e.p.controller.AuthControllerTest - Started AuthControllerTest in 31.331 seconds (process running for 36.225)
+2026-06-13 09:02:32 [Test worker] INFO  c.e.p.controller.AuthControllerTest - Starting AuthControllerTest using Java 17.0.18 with PID 12984 (started by ADMIN in C:\Users\ADMIN\Desktop\project - Copy)
+2026-06-13 09:02:32 [Test worker] INFO  c.e.p.controller.AuthControllerTest - No active profile set, falling back to 1 default profile: "default"
+2026-06-13 09:02:54 [Test worker] INFO  c.e.p.controller.AuthControllerTest - Started AuthControllerTest in 22.73 seconds (process running for 30.173)
+2026-06-13 09:03:29 [restartedMain] INFO  c.example.project.ProjectApplication - Starting ProjectApplication using Java 17.0.18 with PID 1844 (C:\Users\ADMIN\Desktop\project - Copy\build\classes\java\main started by ADMIN in C:\Users\ADMIN\Desktop\project - Copy)
+2026-06-13 09:03:29 [restartedMain] INFO  c.example.project.ProjectApplication - No active profile set, falling back to 1 default profile: "default"
+2026-06-13 09:04:01 [restartedMain] INFO  c.example.project.ProjectApplication - Started ProjectApplication in 34.272 seconds (process running for 37.723)
